@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chase Shepley</title>
+<meta name="claude:search" content="A one-page personal portfolio for a partnerships and community marketer. It leads with current and past marketing roles, showing campaign results from a university giving program and a founder-led lifestyle brand, then a track club she co-founded and leads, rowing, open water swimming and block-print art. Charcoal, cream, muted teal and orange styling with a running-track motif. Also known as a personal website, marketing portfolio or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#303841;--slate:#FF5722;--sage:#76ABAE;--paper:#EFE8DD;--mute:#59616A;--display:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;--body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+/* layout idea: left-aligned oversized type over a running-track motif, ink band for the club, light cards for the work */
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.02}
+p{margin:0}
+a{color:inherit;text-decoration-color:var(--slate);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:20px 0 72px;overflow:hidden;background:var(--sage)}
+.hero .kicker,.hero .now b{color:var(--ink)}
+.hero .herostats .n b{color:var(--paper)}
+.hero .herostats .n span{color:var(--ink)}
+.hero a{text-decoration-color:var(--paper)}
+.hero .btn.solid{background:var(--ink);color:var(--paper)}
+.hero .run.l2,.hero .run.l4{stroke:#fff}
+.nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;font-size:.95rem;font-weight:500;position:relative;padding-bottom:8px}
+.nav::after{content:"";position:absolute;left:50%;bottom:0;width:100vw;margin-left:-50vw;height:2px;background:var(--ink)}
+.nav .mark{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+.nav a{text-decoration:none}
+.nav ul a:hover{text-decoration:underline;text-decoration-color:var(--slate)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:56px}
+.namerow{display:flex;align-items:stretch;gap:clamp(14px,2.5vw,28px);margin:18px 0 clamp(36px,4vw,52px)}
+.hero .namerow h1{margin:0;text-box:trim-both cap alphabetic}
+.headshot{flex:none;position:relative;align-self:stretch;aspect-ratio:3/4;border-radius:999px;overflow:hidden;border:3px solid var(--ink);box-sizing:border-box;box-shadow:0 0 0 3px var(--slate),0 0 0 6px var(--paper)}
+.headshot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem;color:var(--slate)}
+.hero h1{font-weight:800;font-size:clamp(3.4rem,10vw,7.6rem);letter-spacing:-.035em;margin:14px 0 22px}
+.lede{font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.4;max-width:30ch;font-weight:500}
+#hero-copy .lede,#hero-copy .herostats{max-width:var(--row-width,30ch);width:var(--row-width,auto)}
+.herostats{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:28px}
+.herostats .n b{font-size:2.3rem}
+.herostats .n span{display:block;max-width:16ch;line-height:1.3}
+.now{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;max-width:52ch;font-size:1rem}
+.now li{display:grid;grid-template-columns:4.6rem 1fr;gap:0 10px}
+.now b{display:block;font-weight:700;color:var(--slate);width:fit-content;text-decoration:underline;text-decoration-color:var(--slate);text-decoration-thickness:2px;text-underline-offset:3px}
+.now a{text-decoration:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--sage);border-color:var(--ink);color:var(--ink)}
+.track{width:100%;max-width:400px;justify-self:center;margin:0 auto;height:auto}
+.lane{fill:none;stroke:var(--ink);stroke-opacity:.2;stroke-width:2}
+.run{fill:none;stroke:var(--slate);stroke-width:7;stroke-linecap:round;stroke-dasharray:5 95;animation:lap 7s linear infinite}
+.run.l2{stroke:var(--sage);animation-duration:8.5s;animation-delay:-2s}
+.run.l3{stroke:var(--ink);animation-duration:10s;animation-delay:-5s}
+.run.l4{stroke:var(--sage);animation-duration:12s;animation-delay:-1s}
+@keyframes lap{to{stroke-dashoffset:100}}
+.start{stroke:var(--slate);stroke-width:3}
+.track text{font-family:var(--display);font-weight:800;font-size:17px;fill:var(--ink)}
+.track text.credit{font-family:var(--body);font-weight:500;font-size:9px;letter-spacing:.12em;text-transform:uppercase;fill:var(--mute)}
+@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.track{justify-self:center;max-width:260px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Sections">
+      <a class="mark" href="#top">Chase Shepley</a>
+      <ul>
+        <li><a href="#work">Work experience</a></li>
+        <li><a href="#beyond">Beyond work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero-grid" id="top">
+      <div id="hero-copy">
+        <p class="kicker">partnerships and Brand Strategy</p>
+        <div class="namerow"><span class="headshot"><img src="img/headshot.jpg" alt="Chase Shepley"></span><h1>Chase<br>Shepley</h1></div>
+        <p class="lede">I define brand strategy and build the partnerships that grow it. Former US Rowing national team athlete and lifelong lover of competition.</p>
+        <div class="herostats">
+          <div class="n"><b>167%</b><span>partnership revenue growth at KonMari</span></div>
+          <div class="n"><b>3x</b><span>revenue on a flagship Stanford campaign</span></div>
+          <div class="n"><b>225+</b><span>groups managed on campus</span></div>
+        </div>
+        <ul class="now">
+          <li><b>Now</b> Senior Manager, Partnerships and Marketing, The Stanford Fund</li>
+          <li><b>Before</b> Brand and Partnership Manager, KonMari by Marie Kondo</li>
+          <li><b>For fun</b> <a href="#track">Co-founder and lead, Track Friday Track Club</a></li>
+        </ul>
+        <div class="cta">
+          <a class="btn solid" href="#work">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <svg class="track" viewBox="0 0 520 465" role="img" aria-label="Running track with the quote: The winner is the one who refuses to lose. Dale Earnhardt" focusable="false">
+        <g>
+          <rect class="lane" pathLength="100" x="20" y="20" width="480" height="360" rx="180"/>
+          <rect class="lane" pathLength="100" x="46" y="46" width="428" height="308" rx="154"/>
+          <rect class="lane" pathLength="100" x="72" y="72" width="376" height="256" rx="128"/>
+          <rect class="lane" pathLength="100" x="98" y="98" width="324" height="204" rx="102"/>
+        </g>
+        <rect class="run" pathLength="100" x="20" y="20" width="480" height="360" rx="180"/>
+        <rect class="run l2" pathLength="100" x="46" y="46" width="428" height="308" rx="154"/>
+        <rect class="run l3" pathLength="100" x="72" y="72" width="376" height="256" rx="128"/>
+        <rect class="run l4" pathLength="100" x="98" y="98" width="324" height="204" rx="102"/>
+        <line class="start" x1="315" y1="302" x2="315" y2="380"/>
+        <text x="260" y="411" text-anchor="middle">“The winner [is] the one</text>
+        <text x="260" y="433" text-anchor="middle">who refuses to lose”</text>
+        <text class="credit" x="260" y="456" text-anchor="middle">Dale Earnhardt</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+
+<style>
+.sec{padding:88px 0 8px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;letter-spacing:-.03em}
+.role{color:var(--mute);font-weight:500}
+.sec .eyebrow{color:var(--mute);flex-basis:100%}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:start}
+.card{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink)}
+.card h3{font-size:1.65rem;font-weight:700;letter-spacing:-.02em}
+.card.c-a{grid-column:span 3}
+.card.c-b{grid-column:span 3}
+.card.c-c{grid-column:span 6}
+.nums{display:flex;flex-wrap:wrap;gap:10px 26px}
+.n b{display:block;font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;color:var(--slate);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.n span{font-size:.9rem;color:var(--mute)}
+.card img{width:100%;height:auto;border-radius:12px;display:block}
+.linklist{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0;font-weight:600}
+.band{grid-column:span 6;background:var(--sage);border:2px solid var(--ink);border-radius:22px;padding:20px 26px;display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center}
+.band .n b{color:var(--ink)}
+.band .n span{color:var(--ink)}
+.band p{font-weight:500;max-width:52ch}
+@media (max-width:820px){.card.c-a,.card.c-b,.card.c-c{grid-column:span 6}}
+</style>
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">2023 to now</p>
+      <h2 id="work-h">The Stanford Fund</h2>
+      <p class="role">Senior Manager, Partnerships and Marketing</p>
+    </div>
+    <div class="cards">
+      <article class="card c-a">
+        <h3>Summer premium campaign</h3>
+        <div class="nums">
+          <div class="n"><b>3x</b><span>revenue</span></div>
+          <div class="n"><b>2x</b><span>engagement</span></div>
+        </div>
+        <p>year over year, through audience segmentation, clear messaging and authentic content. I sourced and designed the products, led the email program from messaging to design, and managed the budget and every vendor.</p>
+        <ul class="linklist">
+          <li><a href="https://www.instagram.com/p/DbMLYqPky8G/">See the campaign</a></li>
+        </ul>
+      </article>
+      <article class="card c-b">
+        <h3>Impact Reporting</h3>
+        <div class="nums">
+          <div class="n"><b>10,000+</b><span>emails delivered</span></div>
+          <div class="n"><b>+3%</b><span>click-through, year over year</span></div>
+        </div>
+        <img style="border-radius:0" src="img/report.png" width="920" height="590" alt="Mockup of a browser window showing the Stanford Fund 2025-26 Impact Report web page, with a smiling student looking back at the camera next to the report title">
+        <p>Annually, I develop the report, create the content and direct the design, so donors can see their impact across the Stanford community. I ensure pipeline momentum for Stanford through impact driven narratives.</p>
+        <ul class="linklist"><li><a href="https://giving.stanford.edu/the-stanford-fund/impact-report-2025-26">Read the most recent report</a></li></ul>
+      </article>
+      <article class="card c-c">
+        <h3>Impact Profiles, an interview series</h3>
+        <p>I started the series to put student voices in front of our donors and give them a regular reason to engage. I filmed, edited, produced and wrote every profile.</p>
+        <ul class="linklist">
+          <li><a href="https://giving.stanford.edu/stories/cherishing-community-chasing-fun/">Cherishing community and chasing fun</a></li>
+          <li><a href="https://giving.stanford.edu/stories/support-from-every-corner/">Support from every corner</a></li>
+          <li><a href="https://giving.stanford.edu/stories/comedy-community-connection/">Comedy, community and connection</a></li>
+          <li><a href="https://giving.stanford.edu/stories/at-stanford-anything-is-possible/">At Stanford, anything is possible</a></li>
+        </ul>
+      </article>
+      <div class="band">
+        <div class="n"><b>225+</b><span>campus groups I manage</span></div>
+        <div class="n"><b>+20%</b><span>partnership program growth</span></div>
+        <div class="n"><b>+10%</b><span>group participation</span></div>
+        <p>I run our campus partnership program, growing it through targeted programming, events and steady follow-up. I deepen donor ties to community by implementing a content submission framework for groups.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.big{background:var(--ink);color:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:6px;justify-content:space-between}
+.big b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(4rem,11vw,7.4rem);line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.big b{color:var(--slate)}
+.big span{font-size:1.2rem;max-width:30ch;font-weight:600}
+.big .two{display:flex;flex-wrap:wrap;gap:16px 34px;margin-top:14px}
+.big .two b{font-size:3rem}
+.pcard{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chip{font:inherit;font-weight:600;padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.chips li:nth-child(3n+1) .chip{background:var(--sage)}
+.chips li:nth-child(3n+2) .chip{background:#fff}
+.chips li:nth-child(3n) .chip{background:var(--ink);color:var(--paper)}
+.chip:hover,.chip.is-on{transform:translateY(-2px);box-shadow:3px 3px 0 var(--ink)}
+.hint{font-size:.9rem;color:var(--mute);margin-top:-6px}
+.partners{position:relative}
+.bubble{position:relative;background:var(--ink);color:#fff;border-radius:16px;padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.bubble::before{content:"";position:absolute;top:-8px;left:var(--ax,40px);width:16px;height:16px;background:var(--ink);transform:rotate(45deg);border-radius:3px}
+.bimg{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;border-radius:10px;margin-bottom:6px}
+.bimg[hidden]{display:none}
+.bimg.tall{aspect-ratio:auto;width:auto;max-width:100%;max-height:380px;margin:0 auto 8px;object-fit:contain}
+.bubble h4{margin:0;font-family:var(--display);font-size:1.15rem;font-weight:700;color:var(--sage)}
+.bubble p{font-size:1rem;line-height:1.5}
+.bubble a{color:var(--sage);font-weight:600;width:fit-content}
+.bubble a[hidden]{display:none}
+.partners{display:flex;flex-direction:column;gap:14px}
+@media (max-width:820px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="partnerships" aria-labelledby="part-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">2021 to 2023</p>
+      <h2 id="part-h">KonMari by Marie Kondo</h2>
+      <p class="role">Brand and Partnership Manager</p>
+    </div>
+    <div class="pgrid">
+      <div class="big">
+        <b>+167%</b>
+        <span>year-over-year growth in partnership revenue, which reached 40% of total brand revenue.</span>
+        <div class="two"><div><b>+314%</b><span>growth in brand awareness</span></div></div>
+      </div>
+      <div class="pcard">
+        <h3 style="font-size:1.65rem;font-weight:700;letter-spacing:-.02em">Partnerships I built and managed</h3>
+        <div class="partners" id="partners">
+          <ul class="chips">
+            <li><button type="button" class="chip is-on" aria-controls="pbubble" aria-pressed="true" data-img="img/p-googleone.jpg" data-alt="Still from the Google One ad: two people walking through a bright gallery of photo and document walls under the Google One logo" data-name="Google One" data-text="A 2022 campaign pairing Marie Kondo with comedian Keegan-Michael Key to promote Google One storage, plus a landing page of her tips for tidying Gmail, Drive and Photos." data-href="https://9to5google.com/2022/08/16/google-one-ad/">Google One</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-shutterfly.jpg" data-alt="Shutterfly and KonMari collection: a photo book, puzzles and a gift box laid out on a table" data-name="Shutterfly" data-text="A multi-year exclusive collection of photo books, ornaments, calendars, cards and home decor. It launched in October 2021 with 62 products and 17 exclusive designs, and was billed as a first for Shutterfly." data-href="https://www.businesswire.com/news/home/20211005005241/en">Shutterfly</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-cariuma.jpg" data-alt="Cariuma x KonMari canvas sneaker in dusty pink with a white star print and Marie Kondo signature embroidered on the side" data-pos="50% 0%" data-name="Cariuma" data-text="Four canvas styles built on Cariuma's OCA Low sneaker, with a star print and laces made from recycled plastics and organic cotton." data-href="https://www.theindustry.fashion/marie-kondo-has-created-a-trainer-collection-with-an-eco-friendly-twist/">Cariuma</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-stasher.jpg" data-alt="Stasher reusable silicone bags resting on the navy KonMari furoshiki wrap, next to a wrapped gift" data-pos="50% 70%" data-name="Stasher" data-text="A limited-edition holiday bundle of three stand-up reusable silicone bags, wrapped in a furoshiki designed by KonMari. It launched in November 2022." data-href="https://www.businesswire.com/news/home/20221101005036/en/Stasher-Partners-with-Marie-Kondo-for-Easy-Sustainable-Gifting">Stasher</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-momproject.jpg" data-alt="Announcement graphic for The ReCharge conversation between Allison Robinson of The Mom Project and Marie Kondo, May 15, 2023" data-name="The Mom Project" data-text="A virtual conversation and joint brand marketing campaign on gratitude and motherhood between Marie Kondo and Allison Robinson, founder and CEO of The Mom Project, as part of its ReCharge series." data-href="">The Mom Project</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-bluesky.jpg" data-alt="Marie Kondo smiling and hugging a floral 2025 Blue Sky planner, with more planner covers on the table in front of her" data-pos="50% 50%" data-name="Blue Sky" data-text="A Marie Kondo for Blue Sky planner collection with clean weekly and monthly layouts, KonMari tidying worksheets and monthly journaling prompts, in designs like Kintsugi and Hana." data-href="https://bluesky.com/products/kintsugi-charcoal-2025-weekly-8-5x11-marie-kondo-for-blue-sky-planning-calendar">Blue Sky</button></li>
+          </ul>
+          <p class="hint">Hover or tap a partner to see the collaboration.</p>
+          <div class="bubble" id="pbubble" aria-live="polite">
+            <img class="bimg" id="b-img" alt="" hidden>
+            <h4 id="b-name">Google One</h4>
+            <p id="b-text">A 2022 campaign pairing Marie Kondo with comedian Keegan-Michael Key to promote Google One storage, plus a landing page of her tips for tidying Gmail, Drive and Photos.</p>
+            <a id="b-link" href="https://9to5google.com/2022/08/16/google-one-ad/">Read more</a>
+          </div>
+        </div>
+        <p>I sourced new partnerships, negotiated deliverables and licensing with marketing and legal teams, and built and executed the co-branded launches and campaigns that led to multiple six-figure deals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.club{background:var(--ink);color:var(--paper);border-radius:28px;padding:48px 0;margin-bottom:28px}
+.club-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+.eyebrow{font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem;color:var(--sage)}
+.club .eyebrow{color:var(--sage)}
+.subkicker{font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem;color:var(--ink)}
+.subkicker.standalone{margin:0 0 18px}
+.club h3{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em;margin:12px 0 22px}
+.club p+p{margin-top:16px}
+.club .story{font-size:1.15rem;max-width:46ch}
+.club .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.club .btn{border-color:var(--paper);color:var(--paper)}
+.club .btn.solid{background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.club a:focus-visible,.club button:focus-visible{outline-color:var(--sage)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:#232930;border:2px solid rgba(239,232,221,.25);border-radius:18px;padding:20px 20px 22px}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1;letter-spacing:-.03em;color:var(--slate);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:.98rem;line-height:1.4;color:var(--paper)}
+@media (max-width:820px){.club-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.beyond-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bcard{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.bcard h3{font-size:1.65rem;font-weight:700;letter-spacing:-.02em}
+.bcard ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:8px}
+.bcard li::marker{color:var(--slate)}
+.thumbs{display:flex;gap:8px;margin-top:auto}
+.thumbs.two img{height:190px}
+.thumbs img{flex:1 1 0;min-width:0;height:96px;object-fit:cover;border-radius:10px;display:block}
+.rowgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto}
+.rowgrid img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:8px;display:block}
+.crafthero{width:100%;height:auto;border-radius:8px;display:block;margin-top:auto}
+.artgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:170px 170px;gap:8px;margin-top:auto}
+.artgrid img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.artgrid img:first-child{grid-row:span 2}
+@media (max-width:900px){.beyond-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="beyond" aria-labelledby="beyond-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="beyond-h">Beyond work</h2>
+    </div>
+    <div class="club" id="track" role="region" aria-labelledby="track-h">
+      <div class="wrap club-grid">
+        <div>
+          <p class="eyebrow">passion project, 2021 to now</p>
+          <h3 id="track-h">Track Friday Track Club</h3>
+          <p class="story">My best friend and I started doing track workouts at 6:45am on Fridays at Kezar Stadium. Some people thought we were crazy for getting up early to go in circles. Now a growing group shows up every week to sweat, smile and eat well-deserved donuts.</p>
+          <p>I co-founded the club and now lead it, from social and marketing content to event planning. It grew from a few friends to regular Friday mornings with 20-30 people, many who discovered us organically. We are self-funded and free for any person and any pace!</p>
+          <div class="links">
+            <a class="btn solid" href="https://www.instagram.com/trackfridaytc/">Instagram</a>
+            <a class="btn" href="https://strava.app.link/cZo5zzwU6Xb">Strava</a>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6:45</b><span>AM every Friday, at Kezar Stadium in San Francisco</span></div>
+          <div class="stat"><b>2021</b><span>the year two friends started it</span></div>
+          <div class="stat"><b>760</b><span>club members on Strava</span></div>
+          <div class="stat"><b>4x1</b><span>My favorite workout, mile repeats:)</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="subkicker standalone">Hobbies, Interests, and things that keep the wheels moving</p>
+    <div class="beyond-grid">
+      <article class="bcard">
+        <h3>Rowing</h3>
+        <ul>
+          <li>US Rowing National Team: 2018 and 2019 U23 World Championships, with a bronze medal in 2019</li>
+          <li>Stanford varsity: four NCAA D1 championship finishes, three of them 4th place</li>
+          <li>Head of the Charles champion: 2018 collegiate 8+ and 2024 alumnae 8+</li>
+          <li>2019 Pac-12 All-Conference and CRCA Scholar Athlete</li>
+        </ul>
+        <div class="rowgrid">
+          <img src="img/row-ncaa.jpg" alt="Stanford rowing team on the podium at the NCAA Rowing Championships, holding fourth place trophies">
+          <img src="img/row-team.jpg" alt="Seven Stanford rowers smiling on the grass by the water, holding NCAA fourth place trophies">
+          <img src="img/row-boat.jpg" alt="Two US national team rowers in a boat, focused, with oars across the frame" style="object-position:50% 35%">
+          <img src="img/row-flag.jpg" alt="Three US national team rowers hugging, wrapped in an American flag" style="object-position:50% 0%">
+          <img src="img/row-backs.jpg" alt="Four US national team rowers sitting in a row seen from behind, one with an American flag draped over her back">
+          <img src="img/row-hoc.jpg" alt="Nine rowers in medals standing in front of a Head of the Charles backdrop, one holding a trophy" style="object-position:50% 30%">
+        </div>
+      </article>
+      <article class="bcard">
+        <h3>Open water swimming</h3>
+        <ul>
+          <li>Member of South End Rowing Club in San Francisco, founded in 1873</li>
+          <li>Alcatraz to Aquatic Park in 2023 and 2024, and Alcatraz to Pier 39 in 2024</li>
+          <li>Trans Tahoe Relay in 2024: 12 miles, west to east, team of four</li>
+          <li>Tahoe City Swim in 2023, 1.2 miles without a wetsuit: 7th overall and 1st in F25-29</li>
+        </ul>
+        <div class="thumbs two">
+          <img src="img/swim-cap.jpg" alt="Chase in a pink swim cap and goggles, smiling in open water with the Golden Gate Bridge hazy in the distance" style="object-position:40% 45%">
+          <img src="img/swim-sunset.jpg" alt="A swimmer mid-stroke in a lake at sunrise, with the sun low over a forested shoreline" style="object-position:50% 68%">
+        </div>
+      </article>
+      <article class="bcard">
+        <h3>Crafting</h3>
+        <p>I learn by trying, or by YouTube. Lately that means beading, block printing and the occasional water color. I love to challenge myself to try new things and work with my hands.</p>
+        <img class="crafthero" src="img/craft.jpg" width="900" height="700" alt="Block printing in progress: carved rubber blocks, carving tools, scissors and printed paper on a wooden table">
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{padding:96px 0 72px}
+.contact-box{background:var(--sage);border:2px solid var(--ink);border-radius:28px;padding:clamp(28px,6vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+.contact h2{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:800;letter-spacing:-.035em}
+.contact .lines{display:flex;flex-direction:column;gap:12px;font-size:1.15rem;font-weight:500}
+.contact .lines a{font-weight:700}
+.foot{padding:0 0 48px;color:var(--mute);font-size:.9rem}
+@media (max-width:820px){.contact-box{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2 id="contact-h">Let's talk.</h2>
+      <div class="lines">
+        <p>San Francisco, California</p>
+        <p>Email: <a href="mailto:cshepley@alumni.stanford.edu">cshepley@alumni.stanford.edu</a></p>
+        <p><a href="https://www.linkedin.com/in/chase-shepley-726215115/">Chase on LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="foot"><div class="wrap">Chase Shepley, 2026</div></footer>
+
+<style>
+.edbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:50;background:var(--ink);color:var(--paper);border-radius:22px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.28);max-width:calc(100vw - 24px);font-size:.95rem}
+.edbar button,.edpanel button{font:inherit;font-weight:600;border-radius:999px;border:2px solid var(--paper);background:transparent;color:var(--paper);padding:6px 14px;cursor:pointer}
+.edbar button.go,.edpanel button.go{background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.edbar[hidden],.edpanel[hidden]{display:none}
+.editing [data-ed]{outline:2px dashed var(--slate);outline-offset:3px;border-radius:3px;cursor:text}
+.editing [data-ed]:focus,.editing #b-text:focus{outline-style:solid;background:rgba(118,171,174,.45)}
+.editing .club [data-ed],.editing .bubble #b-text{outline-color:var(--sage)}
+.editing #b-text{outline:2px dashed var(--sage);outline-offset:3px;cursor:text}
+.edpanel{position:fixed;inset:0;z-index:60;background:rgba(48,56,65,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.edbox{background:#fff;color:var(--ink);border-radius:18px;padding:20px;max-width:680px;width:100%;display:flex;flex-direction:column;gap:12px}
+.edbox p{font-size:.95rem}
+.edbox textarea{width:100%;height:260px;font:inherit;font-size:.9rem;border:2px solid var(--ink);border-radius:10px;padding:10px;resize:vertical}
+.edbox .row{display:flex;gap:10px;flex-wrap:wrap}
+.edbox button{color:var(--ink);border-color:var(--ink)}
+.edbox button.go{color:var(--ink)}
+</style>
+<div class="edbar" id="edbar" hidden>
+  <span id="edcount">Edit mode: click any text and type. 0 changes.</span>
+  <button type="button" class="go" id="edcopy">Copy my edits</button>
+  <button type="button" id="eddone">Done</button>
+</div>
+<div class="edpanel" id="edpanel" hidden>
+  <div class="edbox" role="dialog" aria-label="Your edits">
+    <p id="edmsg">Paste this list into the chat and I will publish the changes.</p>
+    <textarea id="edtext" readonly></textarea>
+    <div class="row"><button type="button" class="go" id="edagain">Copy again</button><button type="button" id="edclose">Back to editing</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var wrap=document.getElementById('partners');
+  if(!wrap)return;
+  var chips=Array.prototype.slice.call(wrap.querySelectorAll('.chip'));
+  var bubble=document.getElementById('pbubble');
+  var imgEl=document.getElementById('b-img'),nameEl=document.getElementById('b-name'),textEl=document.getElementById('b-text'),linkEl=document.getElementById('b-link');
+  var current=chips[0];
+  function point(c){
+    var w=wrap.getBoundingClientRect(),r=c.getBoundingClientRect();
+    bubble.style.setProperty('--ax',Math.max(20,r.left-w.left+r.width/2-8)+'px');
+  }
+  function show(c,user){
+    current=c;
+    chips.forEach(function(x){var on=x===c;x.classList.toggle('is-on',on);x.setAttribute('aria-pressed',on?'true':'false');});
+    nameEl.textContent=c.getAttribute('data-name');
+    textEl.textContent=c.getAttribute('data-text');
+    var h=c.getAttribute('data-href');
+    if(h){linkEl.href=h;linkEl.hidden=false;}else{linkEl.hidden=true;}
+    var src=c.getAttribute('data-img');
+    if(src&&user){imgEl.src=src;imgEl.alt=c.getAttribute('data-alt')||'';imgEl.classList.toggle('tall',!!c.getAttribute('data-ar'));imgEl.style.objectPosition=c.getAttribute('data-pos')||'50% 50%';imgEl.hidden=false;}else{imgEl.hidden=true;}
+    point(c);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('mouseenter',function(){show(c,true);});
+    c.addEventListener('focus',function(){show(c,true);});
+    c.addEventListener('click',function(){show(c,true);});
+  });
+  window.addEventListener('resize',function(){point(current);});
+  point(current);
+})();
+</script>
+
+<script>
+(function(){
+  var SEL='h1,h2,h3,p,li,.n span,.n b,.stat span,.stat b,.big span,.big b,.btn,.linklist a';
+  function norm(t){return (t||'').replace(/\s+/g,' ').trim();}
+  var all=Array.prototype.slice.call(document.querySelectorAll(SEL)).filter(function(el){
+    return !el.closest('.nav')&&!el.closest('.chips')&&!el.closest('.bubble')&&!el.closest('.edbar')&&!el.closest('.edpanel')&&!el.closest('svg');
+  });
+  var targets=all.filter(function(el){return !all.some(function(o){return o!==el&&el.contains(o);});});
+  targets.forEach(function(el,i){el.setAttribute('data-ed',String(i));el._o=norm(el.textContent);});
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(c){c._o=norm(c.getAttribute('data-text'));});
+  var blurb=document.getElementById('b-text'),bar=document.getElementById('edbar'),count=document.getElementById('edcount');
+  var panel=document.getElementById('edpanel'),box=document.getElementById('edtext'),msg=document.getElementById('edmsg');
+  var on=false;
+  var EDIT_ENABLED=false;
+  function changes(){
+    var out=[];
+    targets.forEach(function(el){
+      var now=norm(el.textContent);
+      if(now!==el._o){var sec=el.closest('section');out.push({where:sec?sec.id:'hero',before:el._o,after:now});}
+    });
+    chips.forEach(function(c){
+      var now=norm(c.getAttribute('data-text'));
+      if(now!==c._o){out.push({where:'partner bubble: '+c.getAttribute('data-name'),before:c._o,after:now});}
+    });
+    return out;
+  }
+  function refresh(){var n=changes().length;count.textContent='Edit mode: click any text and type. '+n+(n===1?' change.':' changes.');}
+  function setOn(v){
+    on=v;document.body.classList.toggle('editing',on);bar.hidden=!on;
+    targets.forEach(function(el){if(on){el.setAttribute('contenteditable','true');}else{el.removeAttribute('contenteditable');}});
+    if(on){blurb.setAttribute('contenteditable','true');}else{blurb.removeAttribute('contenteditable');}
+    refresh();
+  }
+  function report(){
+    var c=changes();
+    if(!c.length){return 'No changes yet.';}
+    var lines=['Edits to my portfolio site ('+c.length+'):',''];
+    c.forEach(function(x,i){lines.push((i+1)+'. ['+x.where+']');lines.push('   BEFORE: '+x.before);lines.push('   AFTER: '+(x.after||'(delete this text)'));lines.push('');});
+    return lines.join('\n');
+  }
+  function copy(){
+    var t=report();box.value=t;panel.hidden=false;box.focus();box.select();
+    var ok=false;
+    try{ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){msg.textContent='Copied. Paste it into the chat and I will publish the changes.';},function(){msg.textContent='Copying was blocked here. The text is selected: press Ctrl+C or Cmd+C, then paste it into the chat.';});ok=true;} }catch(e){}
+    if(!ok){msg.textContent='Copying was blocked here. The text is selected: press Ctrl+C or Cmd+C, then paste it into the chat.';}
+  }
+  document.addEventListener('input',function(e){
+    if(!on)return;
+    if(e.target===blurb){var a=document.querySelector('.chip.is-on');if(a){a.setAttribute('data-text',norm(blurb.textContent));}}
+    refresh();
+  });
+  document.addEventListener('keydown',function(e){
+    var t=e.target;
+    if(t&&t.isContentEditable&&e.key==='Enter'){e.preventDefault();t.blur();return;}
+    if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA)$/.test(t.tagName)))return;
+    if(e.metaKey||e.ctrlKey||e.altKey||!e.key||e.key.length!==1)return;
+    if(!EDIT_ENABLED)return;
+    buf=(buf+e.key.toLowerCase()).slice(-4);
+    if(buf==='edit'){buf='';setOn(!on);}
+  });
+  var buf='';
+  document.addEventListener('paste',function(e){
+    var t=e.target;
+    if(!(t&&t.isContentEditable))return;
+    e.preventDefault();
+    var txt=(e.clipboardData||window.clipboardData).getData('text/plain');
+    document.execCommand('insertText',false,txt.replace(/\s+/g,' '));
+  });
+  document.addEventListener('click',function(e){
+    if(!on)return;
+    var a=e.target.closest&&e.target.closest('a');
+    if(a&&a.isContentEditable){e.preventDefault();}
+  },true);
+  document.getElementById('edcopy').addEventListener('click',copy);
+  document.getElementById('edagain').addEventListener('click',copy);
+  document.getElementById('edclose').addEventListener('click',function(){panel.hidden=true;});
+  document.getElementById('eddone').addEventListener('click',function(){setOn(false);});
+  function fromHash(){if(EDIT_ENABLED&&location.hash==='#edit-mode'){setOn(true);}}
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+<script>
+(function(){var h=document.querySelector('.headshot'),t=document.querySelector('.namerow h1'),row=document.querySelector('.namerow'),c=document.getElementById('hero-copy');if(!h||!t)return;
+function fit(){var r=t.getBoundingClientRect().height;if(r)h.style.width=Math.round(r*0.75)+'px';
+if(c&&row){var w=Math.round(row.getBoundingClientRect().width);if(w)c.style.setProperty('--row-width',w+'px');}}
+fit();if(window.ResizeObserver){new ResizeObserver(fit).observe(t);new ResizeObserver(fit).observe(row);}window.addEventListener('resize',fit);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+<script>
+(function(){
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if(window.matchMedia && window.matchMedia('(pointer: coarse)').matches) return;
+  var cv=document.createElement('canvas');
+  cv.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9999';
+  document.body.appendChild(cv);
+  var ctx=cv.getContext('2d'),DPR=Math.min(window.devicePixelRatio||1,2);
+  var colors=['255,87,34','118,171,174','48,56,65'];
+  function resize(){cv.width=innerWidth*DPR;cv.height=innerHeight*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);}
+  resize();window.addEventListener('resize',resize);
+  var parts=[],last=0;
+  window.addEventListener('pointermove',function(e){
+    if(e.pointerType&&e.pointerType!=='mouse')return;
+    var now=performance.now();
+    if(now-last<28)return;
+    last=now;
+    var n=1+(Math.random()<0.35?1:0);
+    for(var i=0;i<n;i++){
+      parts.push({
+        x:e.clientX+(Math.random()-0.5)*10,
+        y:e.clientY+(Math.random()-0.5)*10,
+        r:2+Math.random()*6,
+        vx:(Math.random()-0.5)*0.6,
+        vy:-0.3-Math.random()*0.7,
+        a:0.55+Math.random()*0.3,
+        c:colors[Math.random()<0.75?0:(Math.random()<0.5?1:2)]
+      });
+    }
+    if(parts.length>140)parts.splice(0,parts.length-140);
+  },{passive:true});
+  function tick(){
+    ctx.clearRect(0,0,cv.width,cv.height);
+    for(var i=parts.length-1;i>=0;i--){
+      var p=parts[i];
+      p.x+=p.vx;p.y+=p.vy;p.vy-=0.004;p.a-=0.016;p.r*=0.985;
+      if(p.a<=0.02||p.r<=0.3){parts.splice(i,1);continue;}
+      ctx.beginPath();
+      ctx.fillStyle='rgba('+p.c+','+Math.max(p.a,0)+')';
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fill();
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
