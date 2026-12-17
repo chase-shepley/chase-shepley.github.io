@@ -130,7 +130,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
 .cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:start}
 .card{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .18s,box-shadow .18s}
 .card:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink)}
-.card h3{font-size:1.65rem;font-weight:700;letter-spacing:-.02em}
+.card h3,.band h3{font-size:1.65rem;font-weight:700;letter-spacing:-.02em}
 .card.c-a{grid-column:span 3}
 .card.c-b{grid-column:span 3}
 .card.c-c{grid-column:span 6}
@@ -139,9 +139,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
 .n span{font-size:.9rem;color:var(--mute)}
 .card img{width:100%;height:auto;border-radius:12px;display:block}
 .linklist{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0;font-weight:600}
-.band{grid-column:span 6;background:var(--sage);border:2px solid var(--ink);border-radius:22px;padding:20px 26px;display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center}
+.band{grid-column:span 6;background:var(--sage);border:2px solid var(--ink);border-radius:22px;padding:26px;display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center}
 .band .n b{color:var(--ink)}
 .band .n span{color:var(--ink)}
+.band h3{flex-basis:100%}
 .band p{font-weight:500;max-width:52ch}
 @media (max-width:820px){.card.c-a,.card.c-b,.card.c-c{grid-column:span 6}}
 </style>
@@ -174,6 +175,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
         <p>Annually, I develop the report, create the content and direct the design, so donors can see their impact across the Stanford community. I ensure pipeline momentum for Stanford through impact driven narratives.</p>
         <ul class="linklist"><li><a href="https://giving.stanford.edu/the-stanford-fund/impact-report-2025-26">Read the most recent report</a></li></ul>
       </article>
+      <div class="band">
+        <h3>Partnership Program</h3>
+        <div class="n"><b>225+</b><span>campus groups I manage</span></div>
+        <div class="n"><b>+20%</b><span>program growth</span></div>
+        <div class="n"><b>+10%</b><span>group participation</span></div>
+        <p>I execute our campus partnership program, growing it through targeted programming, events and steady follow-up. I deepen donor ties to community by implementing a content submission framework for groups.</p>
+      </div>
       <article class="card c-c">
         <h3>Impact Profiles, an interview series</h3>
         <p>I started the series to put student voices in front of our donors and give them a regular reason to engage. I filmed, edited, produced and wrote every profile.</p>
@@ -184,12 +192,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
           <li><a href="https://giving.stanford.edu/stories/at-stanford-anything-is-possible/">At Stanford, anything is possible</a></li>
         </ul>
       </article>
-      <div class="band">
-        <div class="n"><b>225+</b><span>campus groups I manage</span></div>
-        <div class="n"><b>+20%</b><span>partnership program growth</span></div>
-        <div class="n"><b>+10%</b><span>group participation</span></div>
-        <p>I run our campus partnership program, growing it through targeted programming, events and steady follow-up. I deepen donor ties to community by implementing a content submission framework for groups.</p>
-      </div>
     </div>
   </div>
 </section>
