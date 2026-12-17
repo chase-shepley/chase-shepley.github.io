@@ -132,7 +132,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
 .card:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--ink)}
 .card h3,.band h3{font-size:1.65rem;font-weight:700;letter-spacing:-.02em}
 .card.c-a{grid-column:span 3}
-.card.c-b{grid-column:span 3}
+.card.c-b{grid-column:span 3;grid-row:span 2}
 .card.c-c{grid-column:span 6}
 .nums{display:flex;flex-wrap:wrap;gap:10px 26px}
 .n b{display:block;font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;color:var(--slate);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
@@ -144,7 +144,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
 .band .n span{color:var(--ink)}
 .band h3{flex-basis:100%}
 .band p{font-weight:500;max-width:52ch}
-@media (max-width:820px){.card.c-a,.card.c-b,.card.c-c{grid-column:span 6}}
+@media (max-width:820px){.card.c-a,.card.c-b,.card.c-c{grid-column:span 6}.card.c-b{grid-row:auto}}
 </style>
 <section class="sec" id="work" aria-labelledby="work-h">
   <div class="wrap">
@@ -174,6 +174,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
         <img style="border-radius:0" src="img/report.png" width="920" height="590" alt="Mockup of a browser window showing the Stanford Fund 2025-26 Impact Report web page, with a smiling student looking back at the camera next to the report title">
         <p>Annually, I develop the report, create the content and direct the design, so donors can see their impact across the Stanford community. I ensure pipeline momentum for Stanford through impact driven narratives.</p>
         <ul class="linklist"><li><a href="https://giving.stanford.edu/the-stanford-fund/impact-report-2025-26">Read the most recent report</a></li></ul>
+      </article>
+      <article class="card c-a">
+        <h3>Campaign Strategy</h3>
+        <p style="margin-bottom:18px">I lead on marketing and engagement efforts for Stanford's largest annual fund, a <strong>$27M</strong> portfolio.</p>
+        <div class="nums">
+          <div class="n"><b>+26%</b><span>campaign conversion</span></div>
+          <div class="n"><b>+17%</b><span>revenue, year over year</span></div>
+        </div>
+        <p>For Day of Giving, I executed the incentive pipeline: developing concepts, managing vendor relationships and maintaining strict project timelines.</p>
       </article>
       <div class="band">
         <h3>Partnership Program</h3>
@@ -236,14 +245,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offs
       <div class="big">
         <b>+167%</b>
         <span>year-over-year growth in partnership revenue, which reached 40% of total brand revenue.</span>
-        <div class="two"><div><b>+314%</b><span>growth in brand awareness</span></div></div>
+        <div class="two"><div><b>+314%</b><span>growth in brand awareness</span></div><div><b>3</b><span>external agencies managed: social, PR and creative, from timeline and budget to final quality</span></div></div>
       </div>
       <div class="pcard">
         <h3 style="font-size:1.65rem;font-weight:700;letter-spacing:-.02em">Partnerships I built and managed</h3>
         <div class="partners" id="partners">
           <ul class="chips">
             <li><button type="button" class="chip is-on" aria-controls="pbubble" aria-pressed="true" data-img="img/p-googleone.jpg" data-alt="Still from the Google One ad: two people walking through a bright gallery of photo and document walls under the Google One logo" data-name="Google One" data-text="A 2022 campaign pairing Marie Kondo with comedian Keegan-Michael Key to promote Google One storage, plus a landing page of her tips for tidying Gmail, Drive and Photos." data-href="https://9to5google.com/2022/08/16/google-one-ad/">Google One</button></li>
-            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-shutterfly.jpg" data-alt="Shutterfly and KonMari collection: a photo book, puzzles and a gift box laid out on a table" data-name="Shutterfly" data-text="A multi-year exclusive collection of photo books, ornaments, calendars, cards and home decor. It launched in October 2021 with 62 products and 17 exclusive designs, and was billed as a first for Shutterfly." data-href="https://www.businesswire.com/news/home/20211005005241/en">Shutterfly</button></li>
+            <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-shutterfly.jpg" data-alt="Shutterfly and KonMari collection: a photo book, puzzles and a gift box laid out on a table" data-name="Shutterfly" data-text="A multi-year exclusive collection of photo books, ornaments, calendars, cards and home decor. It successfully launched with 62 products and 17 exclusive designs, and was billed as a first for Shutterfly." data-href="https://www.businesswire.com/news/home/20211005005241/en">Shutterfly</button></li>
             <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-cariuma.jpg" data-alt="Cariuma x KonMari canvas sneaker in dusty pink with a white star print and Marie Kondo signature embroidered on the side" data-pos="50% 0%" data-name="Cariuma" data-text="Four canvas styles built on Cariuma's OCA Low sneaker, with a star print and laces made from recycled plastics and organic cotton." data-href="https://www.theindustry.fashion/marie-kondo-has-created-a-trainer-collection-with-an-eco-friendly-twist/">Cariuma</button></li>
             <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-stasher.jpg" data-alt="Stasher reusable silicone bags resting on the navy KonMari furoshiki wrap, next to a wrapped gift" data-pos="50% 70%" data-name="Stasher" data-text="A limited-edition holiday bundle of three stand-up reusable silicone bags, wrapped in a furoshiki designed by KonMari. It launched in November 2022." data-href="https://www.businesswire.com/news/home/20221101005036/en/Stasher-Partners-with-Marie-Kondo-for-Easy-Sustainable-Gifting">Stasher</button></li>
             <li><button type="button" class="chip" aria-controls="pbubble" aria-pressed="false" data-img="img/p-momproject.jpg" data-alt="Announcement graphic for The ReCharge conversation between Allison Robinson of The Mom Project and Marie Kondo, May 15, 2023" data-name="The Mom Project" data-text="A virtual conversation and joint brand marketing campaign on gratitude and motherhood between Marie Kondo and Allison Robinson, founder and CEO of The Mom Project, as part of its ReCharge series." data-href="">The Mom Project</button></li>
